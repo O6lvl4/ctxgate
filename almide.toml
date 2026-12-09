@@ -10,3 +10,19 @@ hew = { git = "https://github.com/O6lvl4/hew" }
 # from an owner the root manifest trusts.
 [trust]
 owners = ["github.com/O6lvl4"]
+
+[permissions]
+allow = ["FS.read", "FS.write", "IO.stdin", "IO.stdout", "IO.stderr", "Env.read", "Proc", "Time", "Abort", "Env.write"]
+# The files are the ones a tool call names, the vault and the settings it registers in; the
+# programs are the command a Codex call runs, CTXGATE_OUTLINE_BIN, HEW_OUTLINE_BIN and
+# CTXGATE_RTK_BIN. Both are known only when it runs, so those places are every place.
+fs = ["*"]
+proc = ["*"]
+# The literal names, and the CTXGATE_* names config.env_int is called with. Env.write is
+# bench/bench.almd setting CTXGATE_HOME.
+env = ["CODEX_THREAD_ID", "CTXGATE_HOME", "HOME", "CTXGATE_OUTLINE_BIN", "CTXGATE_RTK", "CTXGATE_RTK_BIN", "CTXGATE_HEW", "CTXGATE_REDACT", "CTXGATE_DEBUG", "PATH", "HEW_OUTLINE_BIN", "CTXGATE_WINDOW", "CODEX_HOME", "CTXGATE_DEDUP_MIN", "CTXGATE_DIFF_MAX_CELLS", "CTXGATE_GREP_HEAD_LIMIT", "CTXGATE_HEAD", "CTXGATE_LINE_CLIP", "CTXGATE_LVL_AGGRESSIVE", "CTXGATE_LVL_COMPRESS", "CTXGATE_LVL_ISOLATE", "CTXGATE_MAX_BASH", "CTXGATE_MAX_BLOCK", "CTXGATE_MAX_GREP", "CTXGATE_MAX_OTHER", "CTXGATE_MAX_READ", "CTXGATE_OUTLINE_MAX", "CTXGATE_RETAIN_DAYS", "CTXGATE_SALIENT", "CTXGATE_TAIL"]
+
+[permissions.of.hew]
+allow = ["Proc"]
+# The outline provider hew is handed (HEW_OUTLINE_BIN or CTXGATE_OUTLINE_BIN).
+proc = ["*"]
