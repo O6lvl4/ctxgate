@@ -1,3 +1,10 @@
 # almide.lock — auto-generated, do not edit
 
-hew = { git = "https://github.com/O6lvl4/hew", ref = "main", commit = "bb19e492129b69fd032345b8d136588b2b9e1a90" }
+hew = { git = "https://github.com/O6lvl4/hew", ref = "main", commit = "bb19e492129b69fd032345b8d136588b2b9e1a90", sum = "h1:R2pwEnjZA/0xAt++NQwlLez/qCyljcLzc06xUUDniEc=" }
+gramide = { git = "https://github.com/O6lvl4/gramide", ref = "v0.2.12", commit = "4766c32e0f2a70e1a54d0fa911c136ab79721273", sum = "h1:nMkezhxsGTeCARr1LAwI+bVn/Y1pFQ1wbhkQCQ13wnY=" }
+gramide_almide = { git = "https://github.com/O6lvl4/gramide-almide", ref = "v0.1.15", commit = "220022ac599fa05e00b3326e7d7e8ccac1b7183b", sum = "h1:kwwDuz3NePQ+CRyuSpTiyv8L5S/DaSMgg3XMgxry/SE=" }
+gramide_go = { git = "https://github.com/O6lvl4/gramide-go", ref = "v0.1.15", commit = "ad71313cb41b3d46b32efa732573ea1d6ed14015", sum = "h1:MwUn13KNEylekgtvXLqaPytK5K0kMsmZ6PTmhNJadmA=" }
+gramide_rust = { git = "https://github.com/O6lvl4/gramide-rust", ref = "v0.1.17", commit = "be0bd1280b3d2b7e67203471e7a58930bf4ecaef", sum = "h1:92HXVIbjgkf/M4ks98uvpnLIGSs6CKcXpF5sE1uAV8c=" }
+gramide_python = { git = "https://github.com/O6lvl4/gramide-python", ref = "v0.1.14", commit = "49e96a9b02504123c44a475ffbf89436d6f1acdc", sum = "h1:LweMiuKhzjHnKqC/cqfwJ5ma7cvrCl0PcS+IN54HZ5Q=" }
+gramide_javascript = { git = "https://github.com/O6lvl4/gramide-javascript", ref = "v0.3.14", commit = "89d046e0247e6fee4d5b3eb098c5667f23d65dcf", sum = "h1:uZZ63rbKN3g9w+wEuEsRcwfr7EAlcWN9XjNfDS/stBo=" }
+gramide_typescript = { git = "https://github.com/O6lvl4/gramide-typescript", ref = "v0.3.14", commit = "d5514cfa0dae8cbfed4cdb23a3e4413e400b6cf2", sum = "h1:OP0mExSKdaCoq7bv4GkXwBd2B5An8O33ZppPVD8Hcs0=" }
